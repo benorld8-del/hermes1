@@ -1,0 +1,42 @@
+→ Building web UI...
+    
+    > web@0.0.0 build
+    > tsc -b && vite build
+    
+    'tsc' is not recognized as an internal or external command,
+    operable program or batch file.
+    npm error Lifecycle script `build` failed with error:
+    npm error code 1
+    npm error path C:\Users\Веня\Desktop\Георгий ИИ обучение\hermes\web
+    npm error workspace web@0.0.0
+    npm error location C:\Users\Веня\Desktop\Георгий ИИ обучение\hermes\web
+    npm error command failed
+    npm error command C:\Windows\system32\cmd.exe /d /s /c tsc -b && vite build
+    
+    > web@0.0.0 build
+    > tsc -b && vite build
+    
+    'tsc' is not recognized as an internal or external command,
+    operable program or batch file.
+    npm error Lifecycle script `build` failed with error:
+    npm error code 1
+    npm error path C:\Users\Веня\Desktop\Георгий ИИ обучение\hermes\web
+    npm error workspace web@0.0.0
+    npm error location C:\Users\Веня\Desktop\Георгий ИИ обучение\hermes\web
+    npm error command failed
+    npm error command C:\Windows\system32\cmd.exe /d /s /c tsc -b && vite build
+  ✗ Web UI build failed
+
+> web@0.0.0 build
+> tsc -b && vite build
+
+'tsc' is not recognized as an internal or external command,
+operable program or batch file.
+npm error Lifecycle script `build` failed with error:
+npm error code 1
+npm error path C:\Users\Веня\Desktop\Георгий ИИ обучение\hermes\web
+npm error workspace web@0.0.0
+npm error location C:\Users\Веня\Desktop\Георгий ИИ обучение\hermes\web
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c tsc -b && vite build
+  Run manually:  npm install --workspace web && npm run build -w web
